@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-copyfile.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\52c784f40bb6a57dab9b78c41ade0769\nuget-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\759137480ba2bc27fc481327574e363d\nuget-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\7df1236fb8c6bbbb615ea6430553f765\nuget-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\nuget-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9D0B0453-1EA9-3D71-A935-30297F9CEB0B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

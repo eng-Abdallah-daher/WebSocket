@@ -1,0 +1,1 @@
+ C:\\Users\\Hp\\Desktop\\MY\\WebSocket\\.dart_tool\\flutter_build\\ff28749d4bd9b9ce440b2cc837fd573f\\native_assets.yaml: 

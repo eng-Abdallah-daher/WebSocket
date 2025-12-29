@@ -1,0 +1,13 @@
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/CMakeFiles/INSTALL.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/CMakeFiles/ALL_BUILD.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_plugin.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_app.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/flutter/CMakeFiles/flutter_assemble.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/flutter/CMakeFiles/INSTALL.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/runner/CMakeFiles/INSTALL.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/runner/CMakeFiles/hello_world.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/runner/CMakeFiles/ALL_BUILD.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/plugins/audioplayers_windows/CMakeFiles/audioplayers_windows_plugin.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/plugins/audioplayers_windows/CMakeFiles/INSTALL.dir
+C:/Users/Hp/Desktop/MY/WebSocket/build/windows/x64/plugins/audioplayers_windows/CMakeFiles/ALL_BUILD.dir

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\_deps\nuget-subbuild\CMakeFiles\7df1236fb8c6bbbb615ea6430553f765\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9D0B0453-1EA9-3D71-A935-30297F9CEB0B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

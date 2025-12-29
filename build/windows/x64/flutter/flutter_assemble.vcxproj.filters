@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\CMakeFiles\afe2db8972e1e6d4901a48fb065f00a6\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\CMakeFiles\4ebf6fa0910e4e9345f2335355a55980\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Hp\Desktop\MY\WebSocket\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Hp\Desktop\MY\WebSocket\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C00D58EC-2719-3906-AFC4-7AE5BADB5AD8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
